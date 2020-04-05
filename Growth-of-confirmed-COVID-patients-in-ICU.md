@@ -8,6 +8,7 @@ This data is calculated from the [[Confirmed COVID patients in ICU]].
 You are looking at a chart that shows (negative) growth of patients (y-axis) in the ICU between the date (x-axis) and the day before. The product of this calculation is shown as a percentage change.
 
 The formula used is as follow:
+
 ![f1]
 
  E.g. yesterday there were 100 patients, today there are 150. The percentage change is then calculated as follows where the outcome is a growth of 50%. $$150/100-1=.5$$
@@ -21,4 +22,4 @@ E.g. the growth rates for the last 5 days is as follow [1, 2, 3, 4, 5]. The aver
 
 $$ \dfrac{1 + 2 + 3 + 4 + 5}{5} = 3$$
 
-[f1]:http://chart.apis.google.com/chart?cht=tx&chl=m=f(x)=X_i/X_{i-1}
+[f1]:http://chart.apis.google.com/chart?cht=tx&chl=f(x)=X_i/X_{i-1}
