@@ -28,5 +28,5 @@ E.g. the growth rates for the last 5 days is as follow [1, 2, 3, 4, 5]. The aver
 
 [f1]:http://chart.apis.google.com/chart?cht=tx&chl=f(x)=X_i/X_{i-1}
 [f2]:http://chart.apis.google.com/chart?cht=tx&chl=150/100-1=.5
-[f3]:http://chart.apis.google.com/chart?cht=tx&chl=f(x)=\dfrac{(X_{i}+X_{i-1}+\ldots+X_{i-n})}{n}
-[f4]:http://chart.apis.google.com/chart?cht=tx&chl=\dfrac{1 + 2 + 3 + 4 + 5}{5} = 3
+[f3]:http://chart.apis.google.com/chart?cht=tx&chl=f(x)=\frac{(X_{i}%2BX_{i-1}%2B\ldots%2BX_{i-n})}{n}
+[f4]:http://chart.apis.google.com/chart?cht=tx&chl=\frac{1%2B2%2B3%2B4%2B5}{5}%3D3
