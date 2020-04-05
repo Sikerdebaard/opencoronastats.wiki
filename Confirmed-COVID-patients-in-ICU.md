@@ -1,0 +1,1 @@
+This chart uses data directly from Stichting NICE. This data is not processed and is just displayed as reported. The chart is updated once an hour.
