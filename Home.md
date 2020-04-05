@@ -1,1 +1,2 @@
-Welcome to the opencoronastats wiki!
+# Contributing
+Feel free to contribute by opening pull-requests.
