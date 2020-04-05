@@ -1,2 +1,2 @@
 # Contributing
-Feel free to contribute by opening pull-requests.
+Feel free to contribute by opening a pull-request.
