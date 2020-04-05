@@ -24,8 +24,9 @@ The formula used is as follow where n = 5:
 
 E.g. the growth rates for the last 5 days is as follow [1, 2, 3, 4, 5]. The average for these 5 values is then calculated as follows.
 
-![f4] \dfrac{1 + 2 + 3 + 4 + 5}{5} = 3$$
+![f4]
 
 [f1]:http://chart.apis.google.com/chart?cht=tx&chl=f(x)=X_i/X_{i-1}
 [f2]:http://chart.apis.google.com/chart?cht=tx&chl=150/100-1=.5
 [f3]:http://chart.apis.google.com/chart?cht=tx&chl=f(x)=\dfrac{(X_{i}+X_{i-1}+\ldots+X_{i-n})}{n}
+[f4]:http://chart.apis.google.com/chart?cht=tx&chl=\dfrac{1 + 2 + 3 + 4 + 5}{5} = 3
