@@ -16,4 +16,4 @@ The formula is as follows. If the growthrate is postive this indicates a doublin
 
 ![f1]
 
-[f1]:http://chart.apis.google.com/chart?cht=tx&chl=rate%3Dlog%282%29%2Flog%281%2Bgrowthrate%29
+[f1]:http://chart.apis.google.com/chart?cht=tx&chl=rate%3Dlog%282%29%2Flog%281%2B\mid%20growthrate\mid%29
