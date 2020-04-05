@@ -5,10 +5,10 @@ This data is calculated from the last and second-to-last output of the Simple Mo
 # What am I looking at?
 ## Doubling Rate
 The Doubling Rate is the time, in days, it takes for the number of patients to double and is a direct indicator on how fast the virus is spreading. E.g. if the doubling rate is 20 days and the number of patients in the ICU 100 it literally takes 20 days to go from 100 to 200 patients. If the color is green it indicates an upward trend, the 
-number of days is going up. If the color is red it indicates a downward trend, the number of days is going down.
+number of days is going up and the spread of the virus is slowing down compared to yesterday. If the color is red it indicates a downward trend, the number of days is going down and the spread of the virus is speeding up compared to yesterday.
 
 ## Half Life
-Half Life is the time, in days, it takes for the number of patients to halve and is an indicator on how fast the virus is spreading. E.g. if the half life is 20 days and the number of patients in the ICU 100 it literally takes 20 days to go from 100 to 50 patients. If the color is green it indicates a downward trend, the number of days is going down. If the color is red it indicates an upward trend, the number of days is going up.
+Half Life is the time, in days, it takes for the number of patients to halve and is an indicator on how fast the virus is spreading. E.g. if the half life is 20 days and the number of patients in the ICU 100 it literally takes 20 days to go from 100 to 50 patients. If the color is green it indicates a downward trend, the number of days is going down and the number of patients in the ICU is going down faster compared to yesterday. If the color is red it indicates an upward trend, the number of days is going up and the number of patients in the ICU is going down slower compared to yesterday.
 
 ## Formula
 
